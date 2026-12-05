@@ -1,0 +1,324 @@
+body {
+    background-color: #001304;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    top: 0;
+    height: 70px;
+    width: 100%;
+    border-bottom-left-radius: 10%;
+    border-bottom-right-radius: 10%;
+    background: linear-gradient(135deg,
+            rgba(255, 255, 255, 0.06) 0%,
+            rgba(255, 255, 255, 0.01) 100%);
+    backdrop-filter: blur(14px) saturate(140%);
+    -webkit-backdrop-filter: blur(14px) saturate(140%);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow:
+        inset 1.5px 1.5px 2px rgba(255, 255, 255, 0.4),
+        inset -1px -1px 2px rgba(255, 255, 255, 0.06),
+        0 8px 32px rgba(0, 0, 0, 0.45);
+}
+
+.logo {
+    position: relative;
+    z-index: 99;
+}
+
+.logo a {
+    color: #ffffff;
+    text-decoration: none;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+    font-family: "Black Ops One", system-ui;
+    float: left;
+    font-size: 28px;
+    padding-top: 15px;
+    padding-left: 40px;
+}
+
+.logo a span {
+    display: inline-block !important;
+    transition: transform 0.35s ease, color 0.3s ease;
+}
+
+.logo a:hover span {
+    color: #ffd700;
+    text-shadow: 0 0 12px rgba(255, 165, 0, 0.8);
+}
+
+.logo a:hover span:nth-child(1) {
+    transform: translate(-8px, -10px) rotate(-18deg);
+}
+
+.logo a:hover span:nth-child(2) {
+    transform: translate(-4px, 9px) rotate(12deg);
+}
+
+.logo a:hover span:nth-child(3) {
+    transform: translate(0px, -12px) rotate(-10deg);
+}
+
+.logo a:hover span:nth-child(4) {
+    transform: translate(3px, 10px) rotate(15deg);
+}
+
+.logo a:hover span:nth-child(5) {
+    transform: translate(7px, -9px) rotate(-14deg);
+}
+
+.logo a:hover span:nth-child(6) {
+    transform: translate(12px, 8px) rotate(20deg);
+}
+
+.logo a:hover span:nth-child(8) {
+    transform: translate(-6px, -10px) rotate(-15deg);
+}
+
+.logo a:hover span:nth-child(9) {
+    transform: translate(4px, 11px) rotate(14deg);
+}
+
+.logo a:hover span:nth-child(10) {
+    transform: translate(-3px, -13px) rotate(-12deg);
+}
+
+.logo a:hover span:nth-child(11) {
+    transform: translate(6px, 9px) rotate(17deg);
+}
+
+.logo a:hover span:nth-child(12) {
+    transform: translate(-5px, -8px) rotate(-16deg);
+}
+
+.logo a:hover span:nth-child(13) {
+    transform: translate(8px, 12px) rotate(13deg);
+}
+
+.logo a:hover span:nth-child(14) {
+    transform: translate(14px, -10px) rotate(22deg);
+}
+
+.menu {
+    position: fixed;
+    top: 20px;
+    right: 40px;
+    z-index: 100;
+    width: 35px;
+    height: 35px;
+    background: transparent;
+    border: 2px solid #ffffff;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    transition: 0.3s ease;
+}
+
+.menu:hover {
+    border-color: #ffd700;
+}
+
+.menu span {
+    width: 24px;
+    height: 3px;
+    background-color: #ffffff;
+    border-radius: 2px;
+    transition: 0.3s ease;
+}
+
+.menu:hover span {
+    background-color: #ffd700;
+}
+
+.panel-pinggir {
+    position: fixed;
+    top: 0;
+    right: -350px;
+    width: 260px;
+    height: 100vh;
+    background: rgba(15, 15, 15, 0.95);
+    backdrop-filter: blur(8px);
+    z-index: 2000;
+    padding: 80px 30px;
+    box-shadow: -5px 0 20px rgba(0, 0, 0, 0.7);
+    transition: right 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.panel-pinggir.aktif {
+    right: 0;
+}
+
+.close {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 38px;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: #ffd700;
+}
+
+.panel-pinggir ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.panel-pinggir ul li {
+    margin-bottom: 24px;
+}
+
+.panel-pinggir ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-family: "Black Ops One", system-ui;
+    font-size: 20px;
+    transition: 0.3s ease;
+}
+
+.panel-pinggir ul li a:hover {
+    color: #ffd700;
+    padding-left: 8px;
+}
+
+.greeting {
+    clear: both;
+    height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+#teks-ketik {
+    font-family: -apple-system;
+    font-size: 40px;
+    color: #ffffff;
+    text-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
+    border-right: 4px solid #ffd700;
+    padding-right: 10px;
+    animation: kedipkursor 0.7s infinite;
+}
+
+@keyframes kedipkursor {
+
+    0%,
+    100% {
+        border-color: #ffd700;
+    }
+
+    50% {
+        border-color: transparent;
+    }
+}
+
+.lukisan {
+    padding: 40px 0 80px 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.rak-pelukis {
+    margin-bottom: 55px;
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.rak-pelukis.arise {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.nama-pelukis {
+    font-family: system-ui;
+    font-size: 26px;
+    color: #ffd700;
+    margin: 0 0 18px 40px;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+.baris-lukisan {
+    display: flex;
+    gap: 22px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding: 10px 40px 25px 40px;
+}
+
+.baris-lukisan::-webkit-scrollbar {
+    height: 8px;
+}
+
+.baris-lukisan::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    margin: 0 40px;
+}
+
+.baris-lukisan::-webkit-scrollbar-thumb {
+    background: rgba(255, 215, 0, 0.5);
+    border-radius: 10px;
+}
+
+.baris-lukisan::-webkit-scrollbar-thumb:hover {
+    background: #ffd700;
+}
+
+.bingkai-lukisan {
+    flex: 0 0 250px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.bingkai-lukisan:hover {
+    transform: scale(1.05);
+    border-color: #ffd700;
+}
+
+.bingkai-lukisan img {
+    width: 100%;
+    height: 290px;
+    object-fit: cover;
+    background: #0a2410;
+}
+
+.info-lukisan {
+    padding: 14px;
+    color: #ffffff;
+}
+
+.info-lukisan h3 {
+    margin: 0 0 5px 0;
+    font-size: 15px;
+    color: #ffffff;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.info-lukisan p {
+    margin: 0;
+    font-size: 12px;
+    color: #ffd700;
+}
